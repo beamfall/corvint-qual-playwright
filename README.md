@@ -1,3 +1,7 @@
+> **Unaffiliated test copy.** This is a copy of [jupyterlab/jupyterlab](https://github.com/jupyterlab/jupyterlab) at commit `9ae268ffc733aba7470b60bcd877e68e35c68354`,
+> kept by Beamfall only to test [Corvint](https://github.com/beamfall/corvint). Beamfall is not affiliated with or
+> endorsed by the project. Please use the original repository for code, issues and contributions.
+
 **[Installation](#installation)** |
 **[Documentation](https://jupyterlab.readthedocs.io)** |
 **[Contributing](#contributing)** |
